@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
-import About from './components/About.jsx'
+import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
 import Experience from './components/Experience.jsx'
 import Contact from './components/Contact.jsx'
@@ -16,31 +16,16 @@ export default function App() {
           obs.unobserve(e.target)
         }
       })
-    }, { threshold: 0.12 })
+    }, { threshold: 0.1 })
     document.querySelectorAll('.reveal').forEach(el => obs.observe(el))
     return () => obs.disconnect()
-  }, [])
-
-  useEffect(() => {
-    const barObs = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.querySelectorAll('.prof-fill').forEach(fill => {
-            fill.style.width = fill.dataset.pct + '%'
-          })
-          barObs.unobserve(e.target)
-        }
-      })
-    }, { threshold: 0.3 })
-    document.querySelectorAll('.prof-list').forEach(el => barObs.observe(el))
-    return () => barObs.disconnect()
   }, [])
 
   return (
     <>
       <Nav />
       <Hero />
-      <About />
+      <Skills />
       <Projects />
       <Experience />
       <Contact />

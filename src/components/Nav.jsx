@@ -21,35 +21,38 @@ export default function Nav() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  function closeMenu() {
-    setMenuOpen(false)
-  }
-
-  const [first, ...rest] = personal.name.split(' ')
+  function closeMenu() { setMenuOpen(false) }
 
   return (
     <nav id="navbar" className={scrolled ? 'scrolled' : ''}>
       <a href="#home" className="nav-brand">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          <rect width="22" height="22" rx="6" fill="#c0622e"/>
-          <path d="M6 8l5 5 5-5" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-          <path d="M6 13l5 5 5-5" stroke="#e8a882" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <svg className="nav-brand-icon" width="26" height="26" viewBox="0 0 26 26" fill="none">
+          <rect x="1" y="1" width="16" height="16" rx="3.5" stroke="var(--accent)" strokeWidth="1.5"/>
+          <rect x="9" y="9" width="16" height="16" rx="3.5" fill="var(--accent)"/>
         </svg>
-        {first}<span>{rest.join(' ')}</span>
+        {personal.name}
       </a>
+
       <ul className={`nav-links${menuOpen ? ' open' : ''}`}>
-        {['home', 'about', 'projects', 'experience', 'contact'].map(id => (
+        {[
+          { id: 'home',       label: 'About'      },
+          { id: 'skills',     label: 'Skills'     },
+          { id: 'projects',   label: 'Projects'   },
+          { id: 'experience', label: 'Experience' },
+          { id: 'contact',    label: 'Contact'    },
+        ].map(({ id, label }) => (
           <li key={id}>
             <a
               href={`#${id}`}
               className={activeSection === id ? 'active' : ''}
               onClick={closeMenu}
             >
-              {id.charAt(0).toUpperCase() + id.slice(1)}
+              {label}
             </a>
           </li>
         ))}
       </ul>
+
       <div
         className={`nav-toggle${menuOpen ? ' open' : ''}`}
         aria-label="Toggle menu"

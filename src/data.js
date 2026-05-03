@@ -1,130 +1,192 @@
 // ─── data.js ─────────────────────────────────────────────────────────────────
-// Edit ALL your personal content here.
-// Components import from this file — you rarely need to touch anything else.
-// ─────────────────────────────────────────────────────────────────────────────
 
 // ── Identity ──────────────────────────────────────────────────────────────────
 export const personal = {
   name:         'Qiqi Liang',
   role:         'QA Automation Engineer',
-  eyebrow:      'Open to opportunities',
-
+  eyebrow:      'Open to new opportunities — QA/SDET',
   email:        'qliang041@gmail.com',
-  linkedinUrl:  'https://www.linkedin.com/in/qiqiliangmaggie/',                          // TODO: paste your LinkedIn URL
-  linkedinLabel:'linkedin.com/in/qiqiliang',  // TODO: update if different
-  githubUrl:    'https://github.com/qliang8',                          // TODO: paste your GitHub URL
-  githubLabel:  'github.com/qiqiliang',       // TODO: update if different
-  resumeUrl:    '#',                          // TODO: paste your hosted resume URL
+  phone:        '(646) 204-9341',
+  linkedinUrl:  'https://www.linkedin.com/in/qiqiliangmaggie/',
+  linkedinLabel:'linkedin.com/in/qiqiliangmaggie',
+  githubUrl:    'https://github.com/qliang8',
+  githubLabel:  'github.com/qliang8',
+  resumeUrl:    '/Qiqi Liang Resume.pdf',
 }
 
-// ── Hero Section ──────────────────────────────────────────────────────────────
-export const heroRoles = ['Test Automation', 'API & Mobile Testing', 'CI/CD']
+// ── Hero ──────────────────────────────────────────────────────────────────────
+export const heroTagline = 'I build automation frameworks\nthat help payment products ship faster.'
 
 export const heroBio =
-  'QA Automation Engineer with 3 years of experience designing and building scalable ' +
-  'automation frameworks for API, web, and mobile applications. Passionate about ' +
-  'delivering high software quality through automation, collaboration, and CI/CD integration.'
+  'QA Automation Engineer with 3 years at PAX Technology building automation frameworks ' +
+  'for payment products — Android POS terminals, web merchant portals, and AI-assisted reporting. ' +
+  'CS and Information Systems background; equally comfortable designing test architecture ' +
+  'and collaborating across dev, product, and sales to keep releases on track.'
 
-export const heroBadges = [
-  { icon: '✅', text: '200+ Test Cases', pos: 'badge-tl' },
-  { icon: '🤖', text: 'Automation',      pos: 'badge-tr' },
-  { icon: '🚀', text: 'CI / CD',         pos: 'badge-bl' },
-]
+export const heroRoles = ['UI · Mobile · API Automation', 'AI-Powered QA', 'Python & Java', 'CI/CD']
 
 export const stats = [
-  { num: '3+',  label: 'Years Experience'   },
-  { num: '1k+', label: 'Defects Managed'    },
-  { num: '200+', label: 'Test Cases Authored' },
-  { num: '80%', label: 'Efficiency Gain'    },
+  { num: '2+',  label: 'Years at PAX'            },
+  { num: '30+', label: 'Critical Defects Caught'  },
+  { num: '200+',label: 'Test Cases Authored'       },
+  { num: '99%', label: 'Onboarding Success Rate'  },
 ]
 
-// ── About Section ─────────────────────────────────────────────────────────────
+export const heroStats = [
+  { num: '2+',  label: 'years exp'  },
+  { num: '3',   label: 'products'   },
+  { num: '200+',label: 'test cases' },
+]
+
+// ── About ─────────────────────────────────────────────────────────────────────
 export const aboutBio = [
-  "I'm a QA Automation Engineer with 3 years of experience designing and building scalable automation frameworks for API, web, and mobile applications across payment technology and e-commerce domains.",
-  "At PAX Technology, I built Java-based UI automation frameworks using Selenium, TestNG, and Maven — cutting regression execution time from 3 days to 1 day. I also developed end-to-end API test suites in Postman that improved test efficiency by 80% and expanded coverage by 30%.",
-  "I'm equally comfortable on mobile, having tested payment apps across 10+ Android and iOS devices. I thrive in Agile environments, champion cross-functional collaboration, and love building processes and documentation that scale — including 20+ QA guides that accelerated team onboarding by 50%.",
+  "I'm a QA Automation Engineer with 3 years at PAX Technology, where I build automation frameworks for payment applications — from Android POS terminals to web merchant portals and AI-assisted reporting.",
+  "My background spans both Computer Science and Information Systems, which means I'm as comfortable designing test architecture as I am collaborating across dev, product, and sales to keep releases on track.",
+  "I'm looking for a QA or SDET role where I can keep pushing automation further — especially at the intersection of mobile testing, API validation, and AI-powered tooling.",
 ]
 
-export const tools = [
-  'Java', 'Python', 'JavaScript', 'SQL',
-  'Selenium', 'TestNG', 'Appium', 'Cypress', 'JUnit', 'Pytest',
-  'Postman', 'Rest Assured', 'Robot Framework', 'Cucumber', 'Behave',
-  'JMeter', 'Allure Reports', 'Jenkins', 'GitHub Actions',
-  'Docker', 'Kubernetes', 'AWS', 'Maven', 'Git',
-  'JIRA', 'Zephyr', 'Confluence',
+export const aboutHighlights = [
+  { num: '2+',  label: 'Years Experience'         },
+  { num: '30+', label: 'Defects Caught'            },
+  { num: '200+',label: 'Test Cases'                },
+  { num: '99%', label: 'Onboarding Rate'           },
 ]
 
-export const proficiencies = [
-  { name: 'UI Test Automation (Selenium/Cypress)', pct: 92 },
-  { name: 'API Testing (Postman/Rest Assured)',    pct: 90 },
-  { name: 'Mobile Testing (Android/iOS)',          pct: 85 },
-  { name: 'CI/CD & DevOps',                       pct: 80 },
-  { name: 'Performance Testing (JMeter)',          pct: 72 },
+export const education = [
+  {
+    school:  'New York University',
+    location:'New York, NY',
+    degree:  'M.S. Information Systems',
+    period:  'Sep 2020 – Dec 2022',
+  },
+  {
+    school:  'Binghamton University',
+    location:'Binghamton, NY',
+    degree:  'B.S. Computer Science',
+    period:  'Aug 2016 – May 2020',
+  },
 ]
 
-export const skills = [
-  { icon: '🖥️', title: 'UI Automation',     tags: ['Selenium', 'Cypress', 'TestNG', 'POM', 'Maven'] },
-  { icon: '🔌', title: 'API Testing',        tags: ['Postman', 'Rest Assured', 'Pytest', 'REST'] },
-  { icon: '📱', title: 'Mobile Testing',     tags: ['Appium', 'Android', 'iOS', '10+ Devices'] },
-  { icon: '🔄', title: 'CI/CD Integration', tags: ['Jenkins', 'GitHub Actions', 'Docker', 'AWS'] },
-  { icon: '⚡', title: 'Performance',        tags: ['JMeter', 'Load Testing', 'Stress Testing'] },
-  { icon: '📋', title: 'Test Management',   tags: ['JIRA', 'Zephyr', 'Confluence', 'Agile'] },
+// ── Skills ────────────────────────────────────────────────────────────────────
+export const skillCategories = [
+  {
+    name: 'Programming Languages',
+    subtitle: 'Daily development use',
+    tags: [
+      { name: 'Java',       level: 'core',     tip: 'Automation framework main language' },
+      { name: 'Python',     level: 'core',     tip: 'Mobile automation scripts' },
+      { name: 'Bash',       level: 'core',     tip: 'ADB and environment config scripts' },
+      { name: 'SQL',        level: 'core',     tip: 'Data validation and queries' },
+      { name: 'JavaScript', level: 'familiar', tip: 'Cypress / Playwright testing' },
+      { name: 'TypeScript', level: 'familiar', tip: 'Type-safe test code' },
+      { name: 'Kotlin',     level: 'familiar', tip: 'Android app understanding' },
+      { name: 'HTML',       level: 'familiar' },
+      { name: 'CSS',        level: 'familiar' },
+    ],
+  },
+  {
+    name: 'Mobile & Web Testing',
+    subtitle: 'End-to-end automation',
+    tags: [
+      { name: 'Appium',         level: 'core',     tip: 'Android POS mobile automation' },
+      { name: 'Selenium',       level: 'core',     tip: 'Web UI automation framework' },
+      { name: 'ADB',            level: 'core',     tip: 'Device control and memory monitoring' },
+      { name: 'Pytest',         level: 'core',     tip: 'Python test framework' },
+      { name: 'TestNG',         level: 'core',     tip: 'Java test suite management' },
+      { name: 'Playwright',     level: 'familiar', tip: 'Modern web automation' },
+      { name: 'Cypress',        level: 'familiar' },
+      { name: 'Robot Framework',level: 'familiar' },
+      { name: 'JUnit',          level: 'familiar' },
+      { name: 'Cucumber',       level: 'familiar' },
+    ],
+  },
+  {
+    name: 'API & Performance Testing',
+    subtitle: 'Interface validation and load',
+    tags: [
+      { name: 'REST Assured', level: 'core',     tip: 'Java API automation testing' },
+      { name: 'Postman',      level: 'core',     tip: 'API debugging and manual validation' },
+      { name: 'JMeter',       level: 'core',     tip: 'Load and performance testing' },
+      { name: 'Maven',        level: 'familiar', tip: 'Java project build management' },
+      { name: 'Gradle',       level: 'familiar' },
+    ],
+  },
+  {
+    name: 'DevOps & Tools',
+    subtitle: 'CI/CD and team collaboration',
+    tags: [
+      { name: 'Git',            level: 'core',     tip: 'Version control daily use' },
+      { name: 'JIRA',           level: 'core',     tip: 'Bug tracking and project management' },
+      { name: 'Confluence',     level: 'core',     tip: 'Test documentation and knowledge base' },
+      { name: 'Zephyr',         level: 'core',     tip: 'Test case management' },
+      { name: 'Claude Code',    level: 'core',     tip: 'AI-driven test automation' },
+      { name: 'Jenkins',        level: 'familiar' },
+      { name: 'GitHub Actions', level: 'familiar' },
+      { name: 'Docker',         level: 'familiar' },
+      { name: 'AWS',            level: 'familiar' },
+      { name: 'Kubernetes',     level: 'familiar' },
+    ],
+  },
 ]
 
-// ── Projects Section ──────────────────────────────────────────────────────────
-// statusClass options: 'status-active' | 'status-complete' | 'status-wip'
+// ── Projects ──────────────────────────────────────────────────────────────────
 export const projects = [
   {
-    icon: '🛒',
-    status: 'Active', statusClass: 'status-active',
-    title: 'E-Commerce UI Automation',
-    desc: 'Designed and documented critical user flows including edge cases and negative test scenarios for an e-commerce website. Built and maintained automated test suites with Java, Selenium, TestNG, and Maven. Integrated GitHub Actions to implement a CI pipeline for automated test execution and reporting.',
-    tags: ['Java', 'Selenium', 'TestNG', 'Maven', 'GitHub Actions', 'POM'],
-    githubUrl: '#', // TODO: paste your demo/GitHub link
+    type:    'Mobile · Android',
+    title:   'Android POS Payment Automation',
+    metrics: ['4→2 days cycle', '40→75 cases', '30+ defects caught'],
+    bullets: [
+      'Designed E2E automated suite with Python, Pytest, and Appium to validate payment flows across multiple transaction types, catching 30+ critical defects before production',
+      'Expanded coverage from 40 to 75 test cases and cut testing cycle from 4 days to 2 days via parallel execution and flaky test elimination',
+      'Integrated card payment simulators and ADB for automated physical card reading and end-to-end transaction validation across regression, stress, and edge case scenarios',
+      'Built real-time PyHTML reporting with ADB-based device memory and CPU monitoring to identify performance regressions before release',
+    ],
+    tags: [
+      { name: 'Python',  level: 'core' },
+      { name: 'Pytest',  level: 'core' },
+      { name: 'Appium',  level: 'core' },
+      { name: 'ADB',     level: 'sec'  },
+      { name: 'PyHTML',  level: 'sec'  },
+    ],
   },
   {
-    icon: '💳',
-    status: 'Active', statusClass: 'status-active',
-    title: 'Merchant Portal Automation Framework',
-    desc: 'Designed, built, and maintained a Java-based UI automation framework (POM, Selenium, TestNG, Maven) for PAX Technology\'s merchant management web portal. Reduced regression execution time from 3 days to 1 day, significantly increasing automation efficiency.',
-    tags: ['Java', 'Selenium', 'TestNG', 'Maven', 'POM', 'Allure Reports'],
-    githubUrl: '#',
+    type:    'Web · API',
+    title:   'Merchant Management Portal Automation',
+    metrics: ['3→1 day regression', '99% onboarding', '+30% coverage'],
+    bullets: [
+      'Designed layered automation suite with Java, Selenium, REST Assured, and TestNG covering onboarding, access control, and device management',
+      'Reduced regression testing from 3 days to 1 day and increased E2E coverage by 30%, enabling faster and more reliable release cycles',
+      'Built data-driven API layer with parameterized positive, negative, and boundary scenarios verifying data integrity across Reseller and Merchant modules',
+      'Built POM-based UI layer targeting high-risk flows — login, merchant creation, and terminal management — achieving 99% onboarding success rate',
+    ],
+    tags: [
+      { name: 'Java',         level: 'core' },
+      { name: 'Selenium',     level: 'core' },
+      { name: 'REST Assured', level: 'core' },
+      { name: 'TestNG',       level: 'sec'  },
+      { name: 'Maven',        level: 'sec'  },
+      { name: 'POM',          level: 'sec'  },
+    ],
   },
   {
-    icon: '🔌',
-    status: 'Active', statusClass: 'status-active',
-    title: 'Payment API Test Suite',
-    desc: 'Developed end-to-end API test suites in Postman for user onboarding, payment processing, and terminal management workflows at PAX Technology. Improved test efficiency by 80% and expanded coverage by 30% across critical payment endpoints.',
-    tags: ['Postman', 'REST API', 'API Testing', 'Test Automation'],
-    githubUrl: '#',
-  },
-  {
-    icon: '📱',
-    status: 'Active', statusClass: 'status-active',
-    title: 'Mobile Payment App Testing',
-    desc: 'Conducted functional, compatibility, UI/UX, performance, and security testing on the PAX payment mobile app across 10+ Android and iOS devices. Identified critical and major defects, ensuring stable and high-quality releases for end users.',
-    tags: ['Appium', 'Android', 'iOS', 'Mobile Testing', 'Performance', 'Security'],
-    githubUrl: '#',
-  },
-  {
-    icon: '🏦',
-    status: 'Complete', statusClass: 'status-complete',
-    title: 'Android Terminal Validation Suite',
-    desc: 'Executed regression, integration, and smoke testing on PAX Android payment terminals, validating configuration, payment flows, settlements, reporting, and messaging modules with full alignment to functional requirements and business rules.',
-    tags: ['Android', 'Regression Testing', 'Integration Testing', 'Smoke Testing'],
-    githubUrl: '#',
-  },
-  {
-    icon: '📚',
-    status: 'Complete', statusClass: 'status-complete',
-    title: 'QA Process & Knowledge Base',
-    desc: 'Led QA knowledge-sharing initiatives and produced 20+ testing and process guides in Confluence, accelerating team onboarding by 50% and improving overall process consistency by 20%. Managed 1,000+ defects and feature requests in JIRA, reducing average defect resolution time by 25%.',
-    tags: ['JIRA', 'Zephyr', 'Confluence', 'Agile', 'Documentation'],
-    githubUrl: '#',
+    type:    'AI · Automation',
+    title:   'AI-Powered Test Report Automation',
+    metrics: ['30→2 min report', '1hr+ per sprint', '100% adopted'],
+    bullets: [
+      'Developed AI-powered automation skill using Claude Sonnet 4.6 with Jira MCP to auto-generate structured test report templates in Confluence',
+      'Reduced report creation from 30 minutes to under 2 minutes using structured system instructions, tool configuration, and output formatting rules',
+      'Adopted as the QA team\'s standard reporting tool, saving 1+ hours per sprint by eliminating repetitive Jira data copy-paste',
+    ],
+    tags: [
+      { name: 'Claude Sonnet', level: 'core' },
+      { name: 'Jira MCP',      level: 'core' },
+      { name: 'Confluence',    level: 'sec'  },
+      { name: 'AI Automation', level: 'sec'  },
+    ],
   },
 ]
 
-// ── Experience Section ────────────────────────────────────────────────────────
+// ── Experience ────────────────────────────────────────────────────────────────
 export const experience = [
   {
     company:  'PAX Technology Inc.',
@@ -132,30 +194,12 @@ export const experience = [
     role:     'QA Engineer',
     period:   'Aug 2023 – Present',
     location: 'Jacksonville, FL',
+    scope:    'Covering three product lines — Android POS terminals, a web-based merchant management portal, and an AI-powered reporting tool — across functional, regression, performance, and security testing.',
     bullets: [
-      'Designed, built, and maintained a Java-based UI automation framework (POM, Selenium, TestNG, Maven) for the merchant management web portal, reducing regression execution time from 3 days to 1 day.',
-      'Developed end-to-end API test suites in Postman for user onboarding, payment processing, and terminal management workflows, improving test efficiency by 80% and expanding coverage by 30%.',
-      'Conducted functional, compatibility, UI/UX, performance, and security testing on the payment mobile app across 10+ Android and iOS devices, identifying critical and major defects.',
-      'Executed regression, integration, and smoke testing on PAX Android payment terminals, validating configuration, payment flows, settlements, reporting, and messaging modules.',
-      'Investigated real-time customer issues through detailed log analysis and root-cause investigation, coordinating hotfixes and validating resolutions to minimize customer impact.',
-      'Authored and maintained 200+ test plans, test cases, and datasets in Zephyr, Word, and Excel, supporting both manual and automated test execution.',
-      'Logged and managed 1,000+ defects and feature requests in JIRA, reducing average defect resolution time by 25%.',
-      'Led QA knowledge-sharing initiatives and produced 20+ testing/process guides in Confluence, accelerating team onboarding by 50% and improving process consistency by 20%.',
+      'Built automation frameworks across mobile (Python/Appium), web (Java/Selenium), and API (REST Assured) layers, identifying 30+ payment-critical defects before production across multiple release cycles',
+      'Conducted multi-platform QA on 10+ Android devices, validating payment, settlement, and reporting modules against functional requirements and business rules',
+      'Architected and maintained a test documentation framework with 200+ test plans and datasets in Zephyr and Jira, standardizing execution and improving reusability across project phases',
+      'Mentored new QA team members with 10+ Confluence training guides; collaborated with dev, product, and sales teams to establish a cross-team notification process that prevented recurring automation breakages',
     ],
-  },
-]
-
-export const education = [
-  {
-    school:  'New York University',
-    location:'New York, NY',
-    degree:  'Master of Science in Information Systems',
-    period:  'Sep 2020 – Dec 2022',
-  },
-  {
-    school:  'Binghamton University',
-    location:'Binghamton, NY',
-    degree:  'Bachelor of Science in Computer Science',
-    period:  'Aug 2016 – May 2020',
   },
 ]
